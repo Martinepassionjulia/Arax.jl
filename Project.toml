@@ -1,0 +1,7 @@
+name = "Arax"
+uuid = "51494901-0e0e-45a3-8f4a-0bf88cbd02c0"
+authors = ["Martinepassionjulia <martcomb@gmail.com>"]
+version = "0.0.1"
+
+[compat]
+julia = "1.10"
